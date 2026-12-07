@@ -20,6 +20,8 @@ from sklearn.metrics import (
     f1_score,
     classification_report
 )
+# Para probar manejo de contextos
+import re
 
 
 # Banner inicial
@@ -133,8 +135,61 @@ pipeline.fit(preguntas,y)
 
 print("\nModelo final entrenado correctamente :)")
 
+# Funcion para resolver el contexto de la edad
+def resolverContextoEdad(texto):
+    # Entrada como parametro
+    t = texto.lower()
+
+    # Buscar y clasificar por coincidencia de texto
+    if any (p in t for p in ["bebe", "bebé", "recien nacido", "recién nacido", "lactante", "gatito", "cachorro"]): 
+        return "alimentacionGatoGatito"
+    if any (p in t for p in ["joven", "año y medio"]):
+        return "alimentacionGatoJoven"
+    if any (p in t for p in ["adulto", "adulta"]):
+        return "alimentaciongatoAdulto"
+    if any (p in t for p in ["maduro", "madura", "senior"]):
+        return "alimentaciongatoMayor"
+    if any(p in t for p in ["viejito", "viejita", "anciano", "anciana", "geriatrico", "geriátrico", "super senior"]):
+        return "alimentacionGatoMaster"
+
+    # Detectar meses
+    matchMeses = re.search(r"(\d+)\s*mes", t)
+    if matchMeses:
+        meses = int(matchMeses.group(1))
+        if meses <= 6:
+            return "alimentacionGatoGatito"
+        elif meses <= 24:
+            return "alimentacionGatoJoven"
+
+    # Detectar años
+    matchAnios = re.search(r"(\d+)\s*año", t)
+
+    if matchAnios:
+        anios = int(matchAnios.group(1))
+        if anios <= 2:
+            return "alimentacionGatoJoven"
+        elif anios <= 6:
+            return "alimentacionGatoAdulto"
+        elif anios <= 10:
+            return "alimentacionGatoMayor"
+        else:
+            return "alimentacionGatoMaster"
+
+    return None
+
+# Funcion para resolver genero
+def resolverContextoGenero(texto):
+    # Entrada como parametro
+    t = texto.lower()
+
+    if any(p in t for p in ["macho", "niño", "varon", "varón"]):
+        return "cuidadosCastracionMacho"
+    if any(p in t for p in ["hembra", "niña", "mujer"]):
+        return "cuidadosesterilizacionHembra"
+    return None
+
 # Funcion responder
-def responder(textoEntrada, umbral=0.2):
+def responder(textoEntrada, umbral=0.15):
     global contextoActual
 
     # Con strip para limpiar posibles espacios en blanco
@@ -146,6 +201,19 @@ def responder(textoEntrada, umbral=0.2):
     # Por si el usuario no escribe nada
     if not textoEntrada:
         return "No escribiste ninguna pregunta. ¿En qué puedo ayudarte?"
+
+    # Si hay un contexto activo, intentar resolver primero la respuesta corta
+    tagContexto = None
+    if contextoActual == "esperandoEdadGato":
+        tagContexto = resolverContextoEdad(textoEntrada)
+    elif contextoActual == "generoGato":
+        tagContexto = resolverContextoGenero(textoEntrada)
+
+    if tagContexto and tagContexto in respuestas:
+        contextoActual = contextoSet.get(tagContexto, None)
+        return random.choice(respuestas[tagContexto])
+
+    # Si no era una respuesta al contexto (o no había contexto), usar el modelo SVM
 
     # Extraer del pipeline el vectorizador y el modelo
     vectorizador = pipeline.named_steps["tfidf"]
@@ -169,25 +237,13 @@ def responder(textoEntrada, umbral=0.2):
         return "No estoy seguro de haber entendido. ¿Puedes reformularlo?"
 
     # Obtener el tag predicho
-    tag_predicho = labelEncoder.inverse_transform([indice_pred])[0]
+    tagPredicho = labelEncoder.inverse_transform([indice_pred])[0]
 
-    # Obtener el contexto requerido del tag predicho
-    contextoRequerido = contextoReq.get(tag_predicho, None)
-
-    # Actualizar contexto actual
-    if contextoRequerido != contextoActual:
-
-        if contextoRequerido is None:
-            contextoActual = None
-
-    opciones = respuestas.get(tag_predicho, [])
+    opciones = respuestas.get(tagPredicho, [])
 
     if opciones:
-        # Actualizar contexto actual
-        contextoActual = contextoSet.get(tag_predicho, None)
-
-        # Responder
-        respuesta = random.choice(opciones)
-        return respuesta
+        contextoActual = contextoSet.get(tagPredicho, None)
+        return random.choice(opciones)
     else:
-        return "Lo siento no tengo una respuesta para eso"
+        return "Lo siento, no tengo respuesta para eso"
+    
