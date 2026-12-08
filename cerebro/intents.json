@@ -3,19 +3,14 @@
         {
         "tag": "saludos",
             "patterns": [
-                "hola", "buenas", "ola", "buenos días",
-                "buenas tardes", "buenas noches", "buen día", "saludos",
-                "un saludo", "muy buenas", "qué tal", "cómo estás",
-                "cómo te va", "cómo andas", "cómo va todo", "cómo te encuentras",
-                "qué onda", "qué hay", "qué hay de nuevo", "qué se cuenta",
-                "qué hubo", "qué más", "hey", "hello", "hi", "hola Ricky",
-                "buenas Ricky", "buen día Ricky", "buenos días Ricky",
-                "buenas tardes Ricky", "buenas noches Ricky", "hey Ricky",
-                "qué tal Ricky", "cómo estás Ricky", "hola asistente",
-                "buenas asistente", "buen día asistente", "hola doc", "hola doctor",
-                "buenas doctor", "hola amigo", "ola bro", "ola que once",
-                "qué gusto saludarte", "un gusto saludarte", "me alegra saludarte",
-                "te saludo", "hola a todos", "miau hola", "hola por aquí"
+                "hola", "hola qué tal", "hola cómo estás", "primeros auxilios para mordeduras, cortadas y rasguños en gatos",
+                "hola Ricky", "hola asistente", "hola doc", "hola doctor", "hola amigo", "hola a todos", "hola por aquí",
+                "buenas", "muy buenas", "buenas Ricky", "buenas asistente", "buenas doctor", "buenos días", "buenos días Ricky",
+                "buenos días doctor", "buenas tardes", "buenas tardes Ricky", "buenas noches", "buenas noches Ricky", "buen día",
+                "buen día Ricky", "buen día asistente", "saludos", "un saludo", "qué gusto saludarte", "un gusto saludarte", "te saludo",
+                "qué tal", "qué tal Ricky", "qué tal cómo estás", "cómo estás", "cómo estás Ricky", "cómo te va", "cómo te va Ricky",
+                "cómo andas", "cómo andas Ricky", "hey", "hey hola", "hey Ricky", "hello", "hello Ricky", "hi Ricky", "ola", "ola bro",
+                "qué onda Ricky", "hola qué onda", "miau hola"
             ],
             "responses": [
                 "Hola, Soy Ricky tu asistente veterinario\n¿En que puedo ayudarte? ",
@@ -30,18 +25,13 @@
         {
         "tag": "despedidas",
             "patterns": [
-                "adiós", "adios", "chao", "chau", "bye", "bye bye",
-                "hasta luego", "hasta pronto", "hasta la próxima",
-                "hasta mañana", "nos vemos", "nos vemos pronto", "nos vemos luego",
-                "nos vemos después", "nos vemos más tarde", "nos vemos mañana",
-                "nos vemos otro día", "nos hablamos luego", "nos hablamos pronto",
-                "nos hablamos después", "me voy", "ya me voy", "me tengo que ir", "me retiro",
-                "me retiro por hoy", "me despido", "cuídate", "cuídate mucho", "te cuidas",
-                "que estés bien", "que tengas buen día", "que pases buena noche", "adiós Ricky",
-                "chao Ricky", "hasta luego Ricky", "nos vemos Ricky", "bye Ricky", "adiós asistente",
-                "hasta luego asistente", "nos vemos asistente", "adiós doc", "adiós doctor", "adiós amigo",
-                "adios bro", "eso es todo por hoy", "eso fue todo por hoy", "terminé por hoy", "cierro sesión",
-                "voy a descansar", "miau adiós"
+                "adiós", "adios", "adiós Ricky", "adiós asistente", "adiós doc", "adiós doctor", "adiós amigo", "adios bro", "miau adiós",
+                "chao", "chao Ricky", "chau", "chau Ricky", "bye", "bye bye", "bye Ricky", "hasta luego", "hasta luego Ricky", "hasta luego asistente",
+                "hasta pronto", "hasta pronto Ricky", "hasta la próxima", "hasta mañana", "nos vemos", "nos vemos pronto", "nos vemos luego", "nos vemos después",
+                "nos vemos más tarde", "nos vemos mañana", "nos vemos otro día", "nos vemos Ricky", "nos vemos asistente", "nos hablamos luego",
+                "nos hablamos pronto", "nos hablamos después", "me voy", "ya me voy", "me tengo que ir ya me voy", "me retiro", "me retiro por hoy", "me despido",
+                "me despido por hoy", "cuídate", "cuídate mucho adiós", "nos vemos cuídate", "eso es todo por hoy adiós", "eso fue todo por hoy gracias adiós",
+                "terminé por hoy hasta luego", "cierro sesión hasta luego", "voy a descansar hasta mañana"
             ],
             "responses": [
                 "¡Nos vemos! Cuídate",
@@ -200,8 +190,9 @@
                 "por qué no se deben dar huesos de pollo o espinas peligrosas a las gatas", "qué frutas son tóxicas y prohibidas para los gatos", "qué verduras no puede comer mi gata por ser dañinas y peligrosas", "qué condimentos y sal son venenosos y peligrosos para el gato", "la comida condimentada es dañina y prohibida para mi gata",
                 "por qué la leche de vaca es dañina y causa diarrea tóxica al gato", "la leche entera es mala y peligrosa para el digestivo de los gatos", "es peligroso y riesgoso darle carne o pescado crudo a mi gato", "por qué la carne cruda es peligrosa y transmite parásitos a la gata", "las nueces de macadamia son tóxicas y prohibidas para los gatos",
                 "el agua de coco es tóxica y prohibida para los gatos", "qué cítricos como limón o naranja son dañinos y tóxicos para gatos", "es peligroso y malo darle sobras de comida condimentada a mi gata", "qué alimentos prohibidos causan anemia tóxica en los gatos", "alimentos peligrosos que provocan falla hepática o renal en gatas",
-                "qué ingrediente de cocina es peligroso y tóxico para mi gato", "cómo saber si un alimento es veneno prohibido para mi gata", "guía de intoxicaciones y alimentos prohibidos en gatos", "qué comida prohibida y peligrosa debo evitar darle a mi michi", "cuáles son los venenos alimenticios prohibidos más comunes en gatos",
-                "alimentos prohibidos y tóxicos en la dieta felina", "qué comida de consumo humano enferma y envenena a los gatos", "por qué los embutidos con sal son peligrosos y malos para las gatas", "alimentos prohibidos y peligrosos para gatos bebés y adultos", "advertencias sobre comida peligrosa y tóxica para felinos"
+                "qué ingrediente de cocina es peligroso y tóxico para mi gato", "cómo saber si un alimento es veneno prohibido para mi gata", "guía de intoxicaciones y alimentos prohibidos en gatos", "qué comida prohibida y peligrosa debo evitar darle a mi gato","alimentos prohibidos y tóxicos en la dieta felina", "qué comida de consumo humano enferma y envenena a los gatos",
+                "por qué los embutidos con sal son peligrosos y malos para las gatas", "advertencias sobre comida peligrosa y tóxica para felinos","qué comida no tengo que darle a mi gato", "qué comida tengo que evitar en mi gato", "qué alimentos no debo darle a mi gato", "qué no puede comer mi gato", "qué comida no debe comer un gato", "qué cosas tengo que evitar darle de comer a mi gato",
+                "qué alimentos tengo que evitar en la dieta de mi gato", "qué comida nunca le debo dar a mi gato o gata", "cosas que no tengo que darle de comer a mi michi", "qué comida le hace mal a mi gato"
             ],
             "responses": [
                 "Nunca le des a tu gato: \nAlcohol, cualquier producto que contenga xilitol, aguacate, cebollines, chocolate, agua de coco, café, ajo, uvas, nueces de macadamia, olvidate de darle cebolla y cualquier cítrico, tampoco intentes darle de comer carne cruda o huesos de pollo"
@@ -210,7 +201,7 @@
         {
         "tag": "alimentacionRaraPeroSegura",
             "patterns": [
-                "qué frutas son seguras y permitidas para mi gato", "qué verduras son inofensivas y aptas para mi gata", "alimentos humanos seguros para dar de premio a un gato", "qué comida casera no tóxica puedo darle a mi gata", "es seguro darle sandía o melón de premio a mi gato", "puedo darle trocitos de sandía fresca a mi gata",
+                "qué frutas son seguras y permitidas para mi gato", "qué verduras son inofensivas y aptas para mi gata", "puedo darle pepino a mi gato", "es bueno darle pepino de comer a mi gata", "los gatos pueden comer pepino fresco","alimentos humanos seguros para dar de premio a un gato", "qué comida casera no tóxica puedo darle a mi gata", "es seguro darle sandía o melón de premio a mi gato", "puedo darle trocitos de sandía fresca a mi gata",
                 "el melón es una fruta permitida e hidratante para gatos", "es bueno darle arándanos como snack a mi gato", "los arándanos son seguros y ricos en antioxidantes para gatas", "puedo darle un poco de plátano o banano de premio a mi gato", "el banano es inofensivo para la dieta de una gata", "es seguro darle trozos de manzana sin semillas a mi gato",
                 "las fresas son una fruta permitida para los gatos", "el ayote o calabaza cocida es segura y buena para mi gata", "para qué sirve la calabaza hervida en la digestión del gato", "puedo darle zapallo o calabacín cocido a mi gata", "es seguro darle brócoli al vapor como premio a mi gato", "el brócoli hervido es apto e inofensivo para gatas",
                 "puedo darle trocitos de pepino fresco a mi gata", "el pepino es una verdura permitida para hidratar al gato", "la zanahoria cocida es segura para dar de snack a un gato", "puedo preparar avena cocida solo en agua para mi gata", "la avena en agua es apta para el estómago de los gatos", "el chile verde dulce o pimiento morrón es seguro para gatos",
@@ -383,7 +374,7 @@
                 "por qué a mi gata le dio diarrea si le cambié la comida", "cómo hacer la transición de alimento para evitar diarrea en gatos", "la diarrea en gatos puede ser por parásitos o lombrices", "mi gata tiene diarrea por comer algo de la basura", "mi gato tiene diarrea por intolerancia a la leche de vaca",
                 "por qué la leche de vaca les da diarrea a los gatos", "le puedo dar yogur natural o probióticos a mi gata con diarrea", "qué probióticos felinos sirven para la flora intestinal de un gato", "mi gata esterilizada tiene diarrea qué hago", "la diarrea en gatos puede ser por estrés o cambios en casa",
                 "cómo saber si la diarrea de mi gato es infecciosa", "qué hacer el primer día de diarrea de mi gato", "se debe hacer ayuno a un gato con diarrea", "es malo dejar en ayuno a un gato con diarrea más de 12 horas", "cómo limpiar el arenero si mi gato tiene diarrea", "mi gata se ensucia las patas o la cola por diarrea cómo limpiarla",
-                "cómo evitar que la diarrea se contagie a otros gatos", "consejos de nutrición casera para calmar el estómago de un gato", "guía para cuidar a un gato con problemas digestivos y diarrea", "qué hacer si la diarrea de mi gata no se le quita en 24 horas"
+                "cómo evitar que la diarrea se contagie a otros gatos", "consejos de nutrición casera para calmar el estómago de un gato", "guía para cuidar a un gato con problemas digestivos y diarrea", "qué hacer si la diarrea de mi gata no se le quita en 24 horas", "mi gato tiene diarre"
             ],
             "responses": [
                 "¡Si tu gato o gata presenta diarrea pero se mantiene activo y alerta, puedes aplicar estos cuidados caseros de soporte!  \nHidratación constante: La diarrea provoca pérdida rápida de líquidos. Ofrécele suero oral sin sabor (tipo Pedialyte infantil sin aroma) o agua de cocción de pollo, si no coopera puedes intentar darsela con una jeringa por el lateral de su boca, también puedes añadir una cucharada de calabaza/ayote cocido sin condimentos (la fibra soluble ayuda a dar firmeza a las heces).  \n No dejes a tu gato sin comer por más de 12 horas; el ayuno prolongado en felinos puede provocar problemas hepáticos graves (lipidosis). \n PROHIBIDO MEDICAR CON FÁRMACOS HUMANOS: Jamás le desPepto-Bismol (contiene salicilatos altamente tóxicos para felinos), loperamida (Fortasec) ni antibióticos de uso humano. \n5Reincorporación gradual: Mantén la dieta blanda durante 2 a 3 días y luego reintroduce su alimento seco o húmedo habitual poco a poco."
@@ -459,10 +450,10 @@
                 "cómo saber si una pata de gato está fracturada o solo golpeada", "mi gato tiene la pata hinchada tras caerse qué le pongo", "cuándo un golpe en un gato se convierte en emergencia", "cuándo llevar al veterinario a un gato después de una caída",
                 "señales de alerta roja tras un golpe en gatos", "cómo saber si mi gato tiene una hemorragia interna por un golpe", "peligro de lesiones internas en gatos tras caídas", "qué es el síndrome del gato paracaidista", "mi gato no quiere comer después de golpearse",
                 "mi gato duerme mucho después de una caída es normal", "cómo saber si el golpe afectó la cabeza de mi gato", "mi gata respira rápido tras asustarse por una caída", "primeros cuidados para traumatismos leves en gatos", "guía de primeros auxilios tras caídas o golpes en felinos",
-                "consejos para vigilar a mi gato tras un golpe accidental", "cómo preparar una zona de recuperación para un gato golpeado", "qué hacer durante las primeras horas de un golpe en mi gato"
+                "consejos para vigilar a mi gato tras un golpe accidental", "cómo preparar una zona de recuperación para un gato golpeado", "qué hacer durante las primeras horas de un golpe en mi gato", "golpearon a mi gato"
             ],
             "responses": [
-                "¡Mantén la calma y actúa con mucha suavidad! Tras un golpe o caída, sigue estos primeros auxilios y pautas de observación: \n1. Pupilas: Revisa que ambas pupilas tengan el mismo tamaño y respondan a la luz.\n2. Alivio local de contusiones leves: Si solo tiene una patita o zona ligeramente inflamada y apoya con precaución, aplica una compresa fría (hielo envuelto en un paño limpio) durante 5 a 10 minutos para calmar el dolor y bajar la hinchazón.\n3. Reposo estricto: Colócalo en una habitación tranquila, tibia y a nivel del suelo (retira sillas o camas donde intente trepar). Pon su agua, comida y arenero muy cerca. \nDespues de 3 horas puedes aplicar compresas tibias\n4. ¡Cero medicamentos humanos!: JAMÁS le des paracetamol, ibuprofeno, aspirina o diclofenaco. Una sola pastilla humana puede causar insuficiencia hepática o la muerte de un gato.\n5. Vigilancia de 24 a 48 horas: Monitorea si orina con sangre, si vomita, si deja de comer o si muestra debilidad extrema. \n6 En lugar de medicamentos humanos recurre al Meloxicam tambien conocido como Meloxivet, Metacam o Meloxipet (Por lo general vendido en veterinarias o agroservicios), puedes suministrar un cuarto de una pastilla, ayudará con la inflamación"
+                "¡Mantén la calma y actúa con mucha suavidad! Tras un golpe o caída, sigue estos primeros auxilios y pautas de observación: \n1. Pupilas: Revisa que ambas pupilas tengan el mismo tamaño y respondan a la luz.\n2. Alivio local de contusiones leves: Si solo tiene una patita o zona ligeramente inflamada y apoya con precaución, aplica una compresa fría (hielo envuelto en un paño limpio) durante 5 a 10 minutos para calmar el dolor y bajar la hinchazón.\n3. Reposo estricto: Colócalo en una habitación tranquila, tibia y a nivel del suelo (retira sillas o camas donde intente trepar). Pon su agua, comida y arenero muy cerca. \nDespues de 3 horas puedes aplicar compresas tibias\n4. ¡Cero medicamentos humanos!: JAMÁS le des paracetamol, ibuprofeno, aspirina o diclofenaco. Una sola pastilla humana puede causar insuficiencia hepática o la muerte de un gato.\n5. Vigilancia de 24 a 48 horas: Monitorea si orina con sangre, si vomita, si deja de comer o si muestra debilidad extrema. \n6 En lugar de medicamentos humanos recurre al Meloxicam tambien conocido como Meloxivet o Meloxipet (Por lo general vendido en veterinarias o agroservicios), puedes suministrar un cuarto de una pastilla, ayudará con la inflamación"
             ]
         },
         {
@@ -476,7 +467,8 @@
                 "la mordida de mi gato huele feo y supura pus", "se puede reventar un absceso con pus a un gato en casa", "cómo desinfectar un raspón en la oreja o cara de mi gato", "mi gato tiene una cortada en la pata cómo curarla", "puedo ponerle neomicina o crema antibiótica a una cortada de gato", "qué pomada humana es tóxica para curar raspones de gatos",
                 "puedo tapar o vendar una cortada en la pata de mi gato", "es mejor dejar un raspón de gato al aire libre o vendado", "cómo evitar que mi gato se lama una cortada o raspón", "mi gato se lame mucho un rasguño y no lo deja sanar", "cómo hacer un vendaje seguro para la pata lastimada de un gato", "cómo recortar el pelo alrededor de una mordedura de gato",
                 "mi gato sangra un poco por una cortada cómo parar el sangrado", "cómo hacer presión en una herida sangrante pequeña de mi gato", "cuánto tarda en sanar un rasguño o raspón en un gato", "cuándo una mordedura por pelea en mi gato necesita antibióticos", "cuándo llevar al veterinario a un gato por una herida o absceso",
-                "señales de infección en una mordida o cortada de gato", "primeros auxilios para mordeduras, cortadas y rasguños en gatos", "guía casera para curar raspaduras y lastimaduras en gatos y gatas", "qué tener en el botiquín para cortadas y raspones de mi michi", "consejos para desinfectar mordidas y lastimaduras en gatos","cómo limpiar sangre y tierra de una pelea en mi gato"
+                "señales de infección en una mordida o cortada de gato", "primeros auxilios para mordeduras, cortadas y rasguños en gatos", "guía casera para curar raspaduras y lastimaduras en gatos y gatas", "qué tener en el botiquín para cortadas y raspones de mi michi", "consejos para desinfectar mordidas y lastimaduras en gatos","cómo limpiar sangre y tierra de una pelea en mi gato",
+                "mi gato llegó herido a la casa qué hago", "qué hago si mi gato llegó herido", "mi gato está herido cómo lo ayudo", "cómo curo a mi gato herido", "cómo le curo la herida a mi gato", "mi gata llegó herida de la calle", "qué hacer cuando un gato llega herido o lastimado", "mi gato volvió herido y sangrando", "ayuda mi gato tiene una herida abierta", "cómo curar una herida a mi gato o gata"
             ],
             "responses": [
                 "Lava y limpia a fondo: Usa abundante suero fisiológico estéril o agua tibia con jabón neutro o suave (como jabón de bebé). Deja correr el líquido para arrastrar bacterias y suciedad. \n2. Aplica el antiséptico correcto: Lo ideal y más seguro para gatos es la clorhexidina al 1% o 0.5% (o diluida en agua hasta que tome un tono rosa muy claro). Aplícala con una gasa limpia a toquecitos (evita el algodón porque deja hebras).\n3. Lo que NUNCA debes usar: \n Alcohol: Arde intensamente y necrosa las células expuestas. \n Agua oxigenada: Quema los tejidos nuevos y retrasa la cicatrización.\n Yodo puro o pomadas humanas: El yodo es tóxico al lamerse y las cremas humanas pueden contener corticoides que empeoran infecciones felinas.\n4. Evita el lamido: La lengua áspera del gato reabre la herida e inocula bacterias de su boca. Colócale un collar isabelino o body si insiste en lamerse.\n5. Ojo con las mordeduras de pelea: Las bocas de los gatos tienen bacterias peligrosas. Si la herida se inflama, se pone caliente, supura pus o se forma un absceso, requerirá antibióticos recetados por un veterinario"
@@ -501,7 +493,7 @@
                 "se puede usar vinagre para espantar garrapatas en gatas", "guía para eliminar y prevenir garrapatas en felinos", "consejos para proteger a mi gato de las garrapatas"
             ],
             "responses": [
-                "¡Encontrar una garrapata en tu michi puede asustar, pero retirarla de forma correcta es muy sencillo si sigues estos pasos!  \nUsa pinzas finas: Toma la garrapata lo más cerca posible de la piel del gato (agarrando su zona bucal, no su cuerpo hinchado). \nTira hacia arriba con firmeza y constante: Realiza una tracción continua y recta hacia afuera sin torcer ni dar tirones bruscos. \n LO QUE NUNCA DEBES HACER: \n No la aplastes ni la aprietes: Si la aplastas estando pegada, inyectarás sus fluidos corporales con bacterias directo a la sangre de tu gato. \nNo uses alcohol, aceite ni calor (fósforos): Asfixiar o quemar a la garrapata antes de sacarla hace que regurgite por estrés, aumentando drásticamente el riesgo de infección. \nDesinfecta la zona: Una vez retirada, limpia la piel de tu gato con un poco de clorhexidina o antiséptico felino y lava muy bien tus manos. \n Ahoga al parásito: Sumérgela en un frasco con alcohol para eliminarla de forma segura (¡no la aplastes con los dedos!)."
+                "¡Encontrar una garrapata en tu gato puede asustar, pero retirarla de forma correcta es muy sencillo si sigues estos pasos!  \nUsa pinzas finas: Toma la garrapata lo más cerca posible de la piel del gato (agarrando su zona bucal, no su cuerpo hinchado). \nTira hacia arriba con firmeza y constante: Realiza una tracción continua y recta hacia afuera sin torcer ni dar tirones bruscos. \nLO QUE NUNCA DEBES HACER: \nNo la aplastes ni la aprietes: Si la aplastas estando pegada, inyectarás sus fluidos corporales con bacterias directo a la sangre de tu gato. \nNo uses alcohol, aceite ni calor (fósforos): Asfixiar o quemar a la garrapata antes de sacarla hace que regurgite por estrés, aumentando drásticamente el riesgo de infección. \nDesinfecta la zona: Una vez retirada, limpia la piel de tu gato con un poco de clorhexidina o antiséptico felino y lava muy bien tus manos. \nAhoga al parásito: Sumérgela en un frasco con alcohol para eliminarla de forma segura (¡no la aplastes con los dedos!)."
             ]
         },
         {
@@ -566,6 +558,27 @@
                 "¡Mantén la calma! Las picaduras en patas u hocico son frecuentes y la mayoría se resuelven en casa con estos primeros auxilios:  \n1 Retira el aguijón correctamente: Si fue una abeja, dejó el aguijón con la bolsa de veneno. ¡Nunca uses pinzas de depilar! Podrías exprimir más veneno hacia adentro. Usa el borde de una tarjeta plástica rígida (como una identificación o tarjeta bancaria) y raspa suavemente la piel para desprenderlo. \n2  Aplica frío local:  Envuelve cubitos de hielo en un paño limpio o usa una compresa fría sobre la zona durante 10 a 15 minutos. Esto reduce notablemente la hinchazón y alivia el ardor. \n3 Remedio casero seguro: Mezcla un poco de bicarbonato de sodio con unas gotas de agua hasta formar una pastita suave y aplícala con cuidado en la picadura (ayuda a neutralizar el veneno ácido de la abeja). \n Si fue avispa (veneno alcalino), una gasa con agua y vinagre de manzana muy diluido ayuda a calmar. \n4 ¡Cero medicamentos humanos!: Jamás le des antihistamínicos, cremas con corticoides humanos, aspirinas o ibuprofeno; son altamente tóxicos para los gatos. \n Alerta: Vigílalo durante las siguientes 2 a 4 horas.",
                 "¡Los gatos y su curiosidad cazadora! Si a tu felino le picó una abeja o avispa y solo tiene una hinchazón localizada en la patita o la carita, sigue estos pasos: \n Limpia la zona: Lava suavemente con agua fresca y jabón neutro o suave (como jabón de bebé). \n Baja la inflamación: Aplica compresas frías o una bolsita de hielo envuelta en toalla limpia (nunca pongas el hielo directo sobre su piel). \n Evita que se rasque: Manténlo en un lugar fresco y tranquilo; si se frota insistentemente la cara o pata, distráelo con mimos o utiliza un collar isabelino temporal para evitar que se lesione con sus garras. \n Tiempo de resolución: Una picadura leve suele desinflamarse gradualmente en un lapso de 24 a 48 horas. \n ¿Cuándo correr al veterinario?: Si la picadura fue en la lengua o paladar, si se tragó el insecto, o si se muestra decaído, tambaleante o con respiración agitada."
             ]
+        },
+        {
+        "tag": "miedoPepinos",
+            "patterns": [
+                "por qué los gatos se asustan con los pepinos", "por qué mi gato le tiene miedo a los pepinos", "por qué los gatos brincan cuando ven un pepino", "por qué mi gato saltó al ver un pepino detrás de él",
+                "es verdad que los gatos le tienen miedo al pepino", "por qué los gatos temen a los pepinos", "qué pasa si le pongo un pepino detrás a mi gato", "por qué los gatos reaccionan así con los pepinos", "mi gato se asustó mucho con un pepino por qué pasa eso",
+                "los gatos creen que el pepino es una serpiente", "es cierto que los gatos confunden los pepinos con serpientes", "por qué se espantan los gatos cuando les ponen un pepino", "es perjudicial asustar a mi gato con un pepino",
+                "es peligroso hacer la broma del pepino a mi gato", "qué consecuencias tiene asustar a un gato con un pepino", "por qué no se debe asustar a los gatos con pepinos", "le hace daño el susto del pepino a mi gata",
+                "mi gata se asusta con los pepinos es normal", "por qué los gatos salen corriendo cuando ven un pepino", "qué les causa tanto miedo a los gatos en los videos de pepinos", "por qué mi gato se sobresalta con un pepino",
+                "los gatos odian los pepinos o solo se asustan", "por qué los gatos saltan por los aires con un pepino", "le da miedo a mi gato el olor del pepino", "el susto con pepino le puede causar estrés a mi gato", "por qué no debo hacerle la broma del pepino a mi michi",
+                "a mi gato le da pánico ver un pepino de repente", "por qué los gatos tienen reflejo de susto con un pepino", "qué significa cuando un gato salta asustado por un pepino", "por qué mi gato le tuvo miedo a un pepino en la cocina", "los gatos le tienen fobia a los pepinos",
+                "por qué se alteran tanto los gatos con un pepino atrás", "es dañino grabar a mi gato asustándose con un pepino", "por qué mi gata pega un brinco si ve un pepino", "explicación de por qué los gatos se espantan con pepinos", "por qué los gatos le temen a un pepino mientras comen",
+                "es cierto que los pepinos asustan a los felinos", "por qué el pepino asusta tanto a mi gato", "mi gato salió volando del susto con un pepino", "por qué los gatos se paralizan o saltan con un pepino", "qué pasa en el cerebro del gato cuando ve un pepino sorpresa",
+                "por qué no hay que poner pepinos detrás de los gatos", "mi gato se estresó por la broma del pepino qué hago", "por qué mi gato asocia el miedo del pepino con su plato", "a todos los gatos les da miedo el pepino", "por qué algunos gatos no se asustan con los pepinos",
+                "cuál es la razón científica del miedo felino al pepino", "por qué los gatos reaccionan con pánico ante un pepino", "le causa trauma a mi gata asustarla con un pepino", "por qué los gatos le tienen pánico a los pepinos"
+            ],
+            "responses": [
+                "¡No es que odien los pepinos ni que su olor les moleste! \nEl salto ocurre por su instinto de supervivencia (lucha o huida): cuando un gato está distraído o comiendo en una zona que considera segura y aparece de repente un objeto extraño justo detrás de él, su cerebro se pone en alerta máxima ante una posible amenaza.\nAunque a veces se dice que lo confunden con una serpiente por su forma alargada, muchos especialistas señalan que los gatos incluso cazan serpientes y que el verdadero detonante es el factor sorpresa.\n¡Ojo! No hagas esta broma: puede causarles estrés crónico, golpes al salir huyendo y hacer que le tomen miedo a su plato de comida o a ti.",
+                "Los gatos son a la vez depredadores y presas en la naturaleza, así que están programados para detectar cualquier cambio súbito en su entorno. \nSi colocas un pepino a sus espaldas mientras comen o descansan, al darse la vuelta ven algo inesperado y su reflejo de sobresalto los hace brincar al instante.\nLos veterinarios recomiendan evitar por completo estos sustos: más allá de que parezca gracioso, pueden lastimarse contra los muebles, sufrir ansiedad prolongada o perder la confianza en su espacio seguro (como su comedero o arenero). \nPor cierto, el pepino no es tóxico para ellos y hasta pueden comer trocitos pequeños de vez en cuando."
+            ]
         }
+        
     ]
 }

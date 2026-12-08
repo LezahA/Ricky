@@ -189,7 +189,7 @@ def resolverContextoGenero(texto):
     return None
 
 # Funcion responder
-def responder(textoEntrada, umbral=0.15):
+def responder(textoEntrada, umbral=-0.25, margenMin=0.25):
     global contextoActual
 
     # Con strip para limpiar posibles espacios en blanco
@@ -232,8 +232,9 @@ def responder(textoEntrada, umbral=0.15):
     indice_pred = int(np.argmax(scores))
     confianza = float(scores[indice_pred])
 
-    # Si la confianza es baja, no responder con seguridad
-    if confianza < umbral:
+    scoresOrdenados = np.sort(scores)[::-1]
+    margen = float(scoresOrdenados[0] - scoresOrdenados[1])
+    if confianza < umbral and margen < margenMin:
         return "No estoy seguro de haber entendido. ¿Puedes reformularlo?"
 
     # Obtener el tag predicho
