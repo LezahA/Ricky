@@ -52,7 +52,6 @@ def cargarFuente():
         print("rutaFuente:", rutaFuente)
 
         fuenteId = QFontDatabase.addApplicationFont(rutaFuente)
-        #print("fuenteId:", fuenteId)
 
         if fuenteId != -1:
             familias = QFontDatabase.applicationFontFamilies(fuenteId)
@@ -167,10 +166,17 @@ class ventanaChat(QWidget):
         """)
         layout.addWidget(header)
         
+        # Chat
         self.chat_list = QListWidget()
         # Para salto de linea
         self.chat_list.setWordWrap(True)
         self.chat_list.setResizeMode(QListWidget.ResizeMode.Adjust)
+
+        # PROBANDO SCROLL AUTOMATICO
+        scrollbar = self.chat_list.verticalScrollBar()
+        scrollbar.rangeChanged.connect(lambda min_val, max_val: scrollbar.setValue(max_val))
+        
+        self.chat_list.setVerticalScrollMode(QListWidget.ScrollMode.ScrollPerPixel)
 
         self.chat_list.setStyleSheet(f"""
             QListWidget {{
@@ -182,7 +188,7 @@ class ventanaChat(QWidget):
             }}
         """)
         layout.addWidget(self.chat_list)
-        
+
         # Layout input
         inputLayout = QHBoxLayout()
         # Barra input
@@ -247,6 +253,7 @@ class ventanaChat(QWidget):
             return
         # Agregar mensaje a la lista, limpiar input y habilitar boton de enviar
         self.chat_list.addItem(mensaje)
+        self.chat_list.scrollToBottom()
         self.input_text.clear()
 
         # asistente en modo pensar
