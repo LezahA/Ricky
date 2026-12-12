@@ -54,7 +54,7 @@ class Asistente:
 
         # Directorio de sprites
         sprites = os.listdir(ruta_completa)
-        print(f"Cargando animación: {ruta_completa}")
+        #print(f"Cargando animación: {ruta_completa}")
         # Procesamiento de sprites segun la cantidad existente en el directorio
         for i in range(1, len(sprites)+1):
             ruta = f"{ruta_completa}{i}.png"  

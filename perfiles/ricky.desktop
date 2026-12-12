@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Ricky
+Comment=Asistente personal para el cuidado de mascotas
+Exec=ricky-asistente
+Icon=rickon
+Terminal=false
+Type=Application
+Categories=Utility;

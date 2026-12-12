@@ -19,7 +19,7 @@ class WidgetPrincipal(QLabel):
         self.setAttribute(Qt.WidgetAttribute.WA_NoSystemBackground)
 
         # Establecer icono
-        self.setWindowIcon(QIcon("./perfiles/icon.png"))
+        self.setWindowIcon(QIcon("./perfiles/rickon.png"))
 
         # Variable para drag
         self.drag_position = QPoint()

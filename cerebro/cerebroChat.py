@@ -27,6 +27,7 @@ import re
 # Banner inicial
 print("\n----------------------------------------------------------------")
 print("Ricky Chatbot Copyright (C) 2026  Hazel Azucena Calderon Bonilla")
+print("                                  Hazel Metzi Calderon Bonilla")
 print("This program comes with ABSOLUTELY NO WARRANTY.")
 print("This is free software, and you are welcome to redistribute it")
 print("under certain conditions.")
